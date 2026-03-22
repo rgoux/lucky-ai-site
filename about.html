@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Lucky AI</title>
+  <meta name="description" content="Lucky AI is an AI consulting studio focused on practical custom agents for small businesses." />
+  <link rel="icon" href="assets/logo-lucky-ai.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="index.html" aria-label="Lucky AI home">
+          <img src="assets/logo-lucky-ai.svg" alt="Lucky AI" />
+        </a>
+        <div class="navlinks" aria-label="Primary">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="about.html">About</a>
+          <a data-nav href="services.html">Services</a>
+          <a data-nav href="contact.html">Contact</a>
+        </div>
+        <a class="cta" href="contact.html">Book a consult</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top:54px">
+      <div class="container">
+        <h1 style="margin:0 0 8px; font-size:40px">About Lucky AI</h1>
+        <p class="sectionP">We help small businesses use AI agents to do more marketing and sales work—without hiring a whole extra team.</p>
+
+        <div class="split">
+          <div class="panel">
+            <h3>What we believe</h3>
+            <ul class="ul">
+              <li><b>AI should be useful</b> — not a demo, not a toy.</li>
+              <li><b>Agents need guardrails</b> — the fastest way to lose trust is “AI gone wild.”</li>
+              <li><b>Small teams win with systems</b> — consistent execution beats sporadic inspiration.</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>What you get</h3>
+            <ul class="ul">
+              <li>Custom agents designed around your real workflow</li>
+              <li>Clear success metrics (so it’s not “vibes-based AI”)</li>
+              <li>Security + privacy-first setup</li>
+              <li>Documentation and handoff so you can own it</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <span class="badge">Modern</span>
+            <h3>Built for today’s tools</h3>
+            <p>Email, docs, spreadsheets, CRMs, forms, webhooks—your agents should live where your work already happens.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Practical</span>
+            <h3>Outcome-driven delivery</h3>
+            <p>We optimize for measurable results: leads, response rate, time saved, and fewer dropped balls.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Human</span>
+            <h3>Automation with taste</h3>
+            <p>No spam cannons. No creepy personalization. Just sharp systems that make you look good.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footerGrid">
+        <div>© <span id="y"></span> Lucky AI</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services — Lucky AI</title>
+  <meta name="description" content="Lucky AI services: AI agent strategy, build + deployment, lead gen and marketing automation, and ongoing iteration." />
+  <link rel="icon" href="assets/logo-lucky-ai.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="index.html" aria-label="Lucky AI home">
+          <img src="assets/logo-lucky-ai.svg" alt="Lucky AI" />
+        </a>
+        <div class="navlinks" aria-label="Primary">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="about.html">About</a>
+          <a data-nav href="services.html">Services</a>
+          <a data-nav href="contact.html">Contact</a>
+        </div>
+        <a class="cta" href="contact.html">Book a consult</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top:54px">
+      <div class="container">
+        <h1 style="margin:0 0 8px; font-size:40px">Services</h1>
+        <p class="sectionP">Pick a package, or we’ll tailor it. Our sweet spot is building custom AI agents that drive lead generation and marketing execution for small businesses.</p>
+
+        <div class="cards">
+          <div class="card">
+            <span class="badge">Strategy</span>
+            <h3>Agent discovery sprint</h3>
+            <p>We map your workflow, define the best agent opportunities, and deliver an execution plan with milestones and success metrics.</p>
+            <p class="small" style="margin-top:10px">Deliverable: roadmap + specs + data/permissions checklist.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Build</span>
+            <h3>Custom agent build + deploy</h3>
+            <p>We implement agents that handle outreach, research, content, and follow-ups—integrated with your tools and guardrails.</p>
+            <p class="small" style="margin-top:10px">Deliverable: working agent + docs + handoff.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Optimize</span>
+            <h3>Ongoing iteration</h3>
+            <p>Monthly improvements, new workflows, performance tuning, and safety checks as your business evolves.</p>
+            <p class="small" style="margin-top:10px">Deliverable: changelog + KPI review + next actions.</p>
+          </div>
+        </div>
+
+        <div class="split">
+          <div class="panel">
+            <h3>Common agent use-cases</h3>
+            <ul class="ul">
+              <li><b>Prospecting</b> — find target companies, contacts, and personalization hooks</li>
+              <li><b>Follow-up</b> — sequences, reminders, and summarizing replies</li>
+              <li><b>Content</b> — weekly plans, blog outlines, social posts, ad variants</li>
+              <li><b>Customer support</b> — triage, FAQ drafts, and ticket summaries</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>How we keep it safe</h3>
+            <ul class="ul">
+              <li>Approval gates for sending messages or making purchases</li>
+              <li>Least-privilege access to data sources</li>
+              <li>Logging + auditability for agent actions</li>
+              <li>Clear boundaries: what the agent can and cannot do</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="margin-top:18px" class="panel">
+          <h3 style="margin-top:0">Want a quick assessment?</h3>
+          <p class="sectionP" style="margin:0">Send us your current workflow (or just describe it), and we’ll suggest the 3 highest-ROI agent automations for your business.</p>
+          <div class="actions" style="margin-top:14px">
+            <a class="cta" href="contact.html">Contact Lucky AI</a>
+            <a class="ghost" href="about.html">Learn more</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footerGrid">
+        <div>© <span id="y"></span> Lucky AI</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>

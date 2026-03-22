@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lucky AI — Custom AI Agents for Small Businesses</title>
+  <meta name="description" content="Lucky AI builds custom AI agents that help small businesses promote, advertise, and generate leads." />
+  <link rel="icon" href="assets/logo-lucky-ai.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="index.html" aria-label="Lucky AI home">
+          <img src="assets/logo-lucky-ai.svg" alt="Lucky AI" />
+        </a>
+        <div class="navlinks" aria-label="Primary">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="about.html">About</a>
+          <a data-nav href="services.html">Services</a>
+          <a data-nav href="contact.html">Contact</a>
+        </div>
+        <a class="cta" href="contact.html">Book a consult</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="heroGrid">
+          <div>
+            <div class="kicker"><span class="dot"></span> AI agents that actually move the needle</div>
+            <h1>Lucky AI builds custom agents that help small businesses <span style="color:var(--brand2)">generate leads</span> and <span style="color:var(--brand)">win more work</span>.</h1>
+            <p class="lede">We design, build, and deploy practical AI agents that automate outreach, follow-up, content creation, and customer support—without turning your business into a science fair.</p>
+            <div class="actions">
+              <a class="cta" href="contact.html">Get a free plan</a>
+              <a class="ghost" href="services.html">See services</a>
+            </div>
+            <p class="small" style="margin-top:12px;">Modern, secure, and tailored to your workflow. No generic “chatbot” nonsense.</p>
+          </div>
+
+          <div class="heroCard" aria-label="Hero graphic">
+            <img src="assets/hero-orbit.svg" alt="Abstract orbit graphic" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">What we do</h2>
+        <p class="sectionP">Lucky AI is an AI consulting studio focused on building custom AI agents for small businesses—especially teams that need more leads, better follow-up, and faster marketing execution.</p>
+
+        <div class="cards">
+          <div class="card">
+            <span class="badge">Lead Gen</span>
+            <h3>Prospecting + Follow-up agents</h3>
+            <p>Build targeted prospect lists, personalize outreach, and keep follow-ups consistent without being spammy.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Marketing</span>
+            <h3>Content + Ads assistants</h3>
+            <p>Create weekly content plans, write posts and landing copy, and generate ad variants aligned to your offer.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Operations</span>
+            <h3>Internal workflow automation</h3>
+            <p>Turn repetitive tasks into reliable systems: intake → quoting → CRM updates → client updates.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div class="panel">
+            <h3>Our approach</h3>
+            <ul class="ul">
+              <li><b>Discover</b> — we map your sales + marketing workflow and identify leverage points.</li>
+              <li><b>Design</b> — we define the agent’s job, guardrails, and success metrics.</li>
+              <li><b>Deploy</b> — we ship an agent that fits your tools (email, CRM, docs, forms).</li>
+              <li><b>Improve</b> — we iterate with real-world feedback and performance data.</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>Typical results</h3>
+            <ul class="ul">
+              <li>Faster outreach and higher response rates through better personalization</li>
+              <li>Consistent follow-ups (without your team remembering to do it)</li>
+              <li>More content output with less time spent staring at a blank page</li>
+              <li>Cleaner handoffs between marketing, sales, and delivery</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footerGrid">
+        <div>© <span id="y"></span> Lucky AI</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap">
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>

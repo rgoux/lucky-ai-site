@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Lucky AI</title>
+  <meta name="description" content="Contact Lucky AI for custom AI agents and consulting." />
+  <link rel="icon" href="assets/logo-lucky-ai.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="index.html" aria-label="Lucky AI home">
+          <img src="assets/logo-lucky-ai.svg" alt="Lucky AI" />
+        </a>
+        <div class="navlinks" aria-label="Primary">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="about.html">About</a>
+          <a data-nav href="services.html">Services</a>
+          <a data-nav href="contact.html">Contact</a>
+        </div>
+        <a class="cta" href="contact.html">Book a consult</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top:54px">
+      <div class="container">
+        <h1 style="margin:0 0 8px; font-size:40px">Contact</h1>
+        <p class="sectionP">Tell us what you’re trying to grow. We’ll respond with a clear plan, not a buzzword salad.</p>
+
+        <div class="split">
+          <div class="panel">
+            <h3 style="margin-top:0">Send a message</h3>
+            <form class="form" data-contact-form>
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@company.com" required />
+              </div>
+              <div class="field">
+                <label for="company">Company</label>
+                <input id="company" name="company" placeholder="Company (optional)" />
+              </div>
+              <div class="field">
+                <label for="message">What do you need?</label>
+                <textarea id="message" name="message" placeholder="Example: We want an AI agent that generates weekly prospect lists and drafts outreach emails. We use Gmail + HubSpot." required></textarea>
+              </div>
+              <button class="cta" type="submit">Open email draft</button>
+              <div class="small">This form opens your email client (mailto). When you set up a real inbox + backend form handler, we can wire it up.</div>
+            </form>
+          </div>
+
+          <div class="panel">
+            <h3 style="margin-top:0">What to include</h3>
+            <ul class="ul">
+              <li>Your offer + who you sell to</li>
+              <li>What you want the agent to do (lead gen, follow-up, content, support)</li>
+              <li>Tools you use (Gmail, Google Sheets, HubSpot, etc.)</li>
+              <li>Any constraints (compliance, approvals, tone)</li>
+            </ul>
+
+            <h3 style="margin:18px 0 10px">Fast start</h3>
+            <p class="sectionP" style="margin:0">If you want, we’ll start with a discovery sprint and deliver a practical agent roadmap in days—not weeks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footerGrid">
+        <div>© <span id="y"></span> Lucky AI</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
